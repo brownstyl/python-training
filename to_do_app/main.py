@@ -1,5 +1,5 @@
-task = []
 
+from datetime import datetime
 while True:
     print("1. Add Task")
     print("2. View task")
@@ -14,10 +14,11 @@ while True:
             print("you've entered an empty word.. please input something.")
             continue
         else:
-            add_task.sorted(key=lambda x: x.upper())
-            task.append(add_task)
+            time_stamp = datetime.now().strftime("%Y-%M-%D %H:%M:%S")
+            with open("file.txt", "a") as write_to_file:
+                writing_to_file = write_to_file.write(f'written on: {time_stamp} \n {str(add_task)} \n \n')
+
             print("====successfully added===")
-            print(task)
 
     elif choice == "2":
         print("level 2")
