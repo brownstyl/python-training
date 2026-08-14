@@ -19,9 +19,12 @@ while True:
                 writing_to_file = write_to_file.write(f'written on: {time_stamp} \n {str(add_task)} \n \n')
 
             print("====successfully added===")
+            print()
 
     elif choice == "2":
-        print("level 2")
+        with open("file.txt", "r") as read_from_file:
+            file_content = read_from_file.read()
+            print(file_content)
 
     elif choice == "3":
         print("level 3")
