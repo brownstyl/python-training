@@ -80,3 +80,21 @@ def calculate_custom_bill(item_price, quantity, discount_rate = 0.05):
 print(calculate_custom_bill(1000, 3))
 print(calculate_custom_bill(1000, 3, 0.10))
 
+
+#*agrs(AGUMENTS) AND **kwargs(KEY WORD ARGUMENTS)
+
+print("==============*args (ARGUMENT implementation) ==============")
+
+def _total_student_(*students):
+    return sum(students)
+
+print(_total_student_(50, 70, 30))
+
+print("==============**kwargs (KEY-WORD ARGUMENT implementation) ==============")
+
+def print_receipt_metadata(**metadata):
+    for key, values in metadata.items():
+        print(f"{key} : {values}")
+
+print_receipt_metadata(name="bola",  office ="ikeja", drawer=4)
+
