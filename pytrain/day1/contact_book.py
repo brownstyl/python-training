@@ -36,3 +36,47 @@ for customer_id, customer_tags in contact.items():
         print(f" found in: {customer_id} Tag: {customer_tags['tags']} Note that: you're a vip member")
     else:
         print(f" {customer_id} you're just an ordinary member ")
+
+print("==================================================")
+#function implementation
+def format_contact(name, phone):
+    return f"Contact: {name} and Phone: {phone}"
+
+
+print(format_contact("brown", 81118843322))
+
+print("==================================================")
+
+
+def calculate_bill(item_price, quantity):
+    discount = 500
+    sub_total = item_price * quantity
+    print(f"Total: {sub_total}")
+
+    if sub_total > 5000:
+        dis = sub_total - discount
+        return f"Note: a discount of {discount} was applied to your bill, so you can now pay {dis}"
+    else:
+        return f"Oops there's no discount for {sub_total}, buy something that total up to 5000 Naira so you can get a discount"
+    
+
+print(calculate_bill(300, 20))
+
+
+print("==========default arguments===========")
+
+def default_cal(item_price, quantity, discount = 500):
+    sub_total = item_price * quantity
+    return sub_total - discount
+
+print(default_cal(10000, 3))
+
+
+def calculate_custom_bill(item_price, quantity, discount_rate = 0.05):
+    sub_total = item_price * quantity
+    print(f"{sub_total * discount_rate} Discount was applied")
+    return sub_total -(sub_total* discount_rate)
+
+print(calculate_custom_bill(1000, 3))
+print(calculate_custom_bill(1000, 3, 0.10))
+
