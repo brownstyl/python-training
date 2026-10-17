@@ -111,5 +111,10 @@ print("======Exercise on *args and **kwargs===========")
 
 def sales_report(*amount, **branch_info):
     cal = sum(amount)
-    for key, values in branch_info.items():
-        return f""
+    return f"The total amount sold is {cal}, under {branch_info}"
+
+#lambda function
+add_vat = lambda total: total * 1.075
+
+print(sales_report(3500,500, branch = "otukpo", cashier = "brown", shift ="morning_shift"))
+print(add_vat(4000))
