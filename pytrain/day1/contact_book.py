@@ -98,3 +98,18 @@ def print_receipt_metadata(**metadata):
 
 print_receipt_metadata(name="bola",  office ="ikeja", drawer=4)
 
+
+#test....
+
+def sum_daily_sales(*amount):
+    return sum(amount)
+
+print(sum_daily_sales(400, 7400, 600, 600, 1000))
+
+
+print("======Exercise on *args and **kwargs===========")
+
+def sales_report(*amount, **branch_info):
+    cal = sum(amount)
+    for key, values in branch_info.items():
+        return f""
