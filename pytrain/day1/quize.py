@@ -27,17 +27,17 @@ def start_quize(questions):
             print(questions[choice])
 
             select = input("Answer: ").strip().lower()
+            counter += 1
 
             if select == answer[choice]:
                 score += 1
-                counter += 1
                 print(f"correct: [{answer[choice]}] is the right answer!!")
             else:
                 print("Oops! that's not the correct ans")
             if counter == 3:
                         print(f"thank  you for playing total questions is 3 and you had gone {counter} times")
                         print(f"you scored: {score}/{len(questions)}")
-                        sys.exit()
+                        break
 
 
         else:
