@@ -1,4 +1,4 @@
-import sys
+
 
 quize_question = {
     "1": "what year did Nigeria got their first independece?",
@@ -8,7 +8,7 @@ quize_question = {
 
 answer = {
     "1": "1960",
-    "2": "tinibu",
+    "2": "Tinibu",
     "3": "naira"
 }
 
@@ -16,12 +16,14 @@ def start_quize(questions):
     score = 0
     start = True
     counter = 0
+    selected = False
+    
     while start:
         choice = input("select a question from (1-3) select 0 to exit: ").strip().lower()
 
         if choice == "0":
             print("thank you for chosing glo.. bye")
-            sys.exit()
+            break
             
         if choice in questions:
             print(questions[choice])
@@ -46,4 +48,4 @@ def start_quize(questions):
     start = False
 
 
-print(start_quize(quize_question))
+start_quize(quize_question)
