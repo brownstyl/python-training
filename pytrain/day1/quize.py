@@ -1,4 +1,4 @@
-import os
+import sys
 
 quize_question = {
     "1": "what year did Nigeria got their first independece?",
@@ -15,27 +15,39 @@ answer = {
 def start_quize(questions):
     score = 0
     start = True
+    counter = 0
     while start:
         choice = input("select a question from (1-3) select 0 to exit: ").strip().lower()
 
-        for key, question in questions.items():
-            if choice == key:
-                print(f"{question}")
-        else:
-            pass
-        select = input("Answer: ").strip().lower()
+        if choice == "0":
+            print("thank you for chosing glo.. bye")
+            sys.exit()
+            
+        if counter == 3:
+                      print(f"thank  you for playing total questio is 3 and you had gone {counter} times")
+                      print(f"you scored: {len(questions)-score}")
+                      sys.exit()
+                        
 
-        for ans_key, ans in answer.items():
-            if select == ans or ans_key:
+        if choice in questions:
+            print(questions[choice])
+
+            select = input("Answer: ").strip().lower()
+
+            if select == answer[choice]:
                 score += 1
-                print(f"correct: [{ans}] is the right answer!!")
-                
+                counter += 1
+                print(f"correct: [{answer[choice]}] is the right answer!!")
             else:
                 print("Oops! Not this time, you entered a wrong answer.")
 
-        if choice == "0":
-            os.exit()
-
+        else:
+            print("Oops! Not this time, you entered a wrong answer.")
+        
+            
+        
+        
+       
     start = False
 
 
