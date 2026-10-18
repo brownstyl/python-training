@@ -8,44 +8,45 @@ quize_question = {
 
 answer = {
     "1": "1960",
-    "2": "Tinibu",
+    "2": "Tinubu",
     "3": "naira"
 }
 
 def start_quize(questions):
     score = 0
-    start = True
-    counter = 0
-    selected = False
-    
-    while start:
-        choice = input("select a question from (1-3) select 0 to exit: ").strip().lower()
+    answered_questions = set()
+    question_choices = ", ".join(questions)
+
+    while True:
+        choice = input(
+            f"Select a question ({question_choices}) or enter 0 to exit: "
+        ).strip().lower()
 
         if choice == "0":
-            print("thank you for chosing glo.. bye")
+            print(f"thank you for playing. You scored: {score}/{len(questions)}")
             break
-            
-        if choice in questions:
-            print(questions[choice])
 
-            select = input("Answer: ").strip().lower()
-            counter += 1
+        if choice not in questions:
+            print("Oops! Not this time, you entered an invalid question number.")
+            continue
 
-            if select == answer[choice]:
-                score += 1
-                print(f"correct: [{answer[choice]}] is the right answer!!")
-            else:
-                print("Oops! that's not the correct ans")
-            if counter == 3:
-                        print(f"thank  you for playing total questions is 3 and you had gone {counter} times")
-                        print(f"you scored: {score}/{len(questions)}")
-                        break
+        if choice in answered_questions:
+            print("You already answered that question. Please choose another.")
+            continue
 
+        print(questions[choice])
+        select = input("Answer: ").strip().lower()
+        answered_questions.add(choice)
 
+        if select == answer[choice].lower():
+            score += 1
+            print(f"correct: [{answer[choice]}] is the right answer!!")
         else:
-            print("Oops! Not this time, you entered a wrong answer.")
-        
-    start = False
+            print("Oops! that's not the correct ans")
+
+        if len(answered_questions) == len(questions):
+            print(f"Thank you for playing. You scored: {score}/{len(questions)}")
+            break
 
 
 start_quize(quize_question)
