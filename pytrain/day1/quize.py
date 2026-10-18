@@ -23,12 +23,6 @@ def start_quize(questions):
             print("thank you for chosing glo.. bye")
             sys.exit()
             
-        if counter == 3:
-                      print(f"thank  you for playing total questio is 3 and you had gone {counter} times")
-                      print(f"you scored: {len(questions)-score}")
-                      sys.exit()
-                        
-
         if choice in questions:
             print(questions[choice])
 
@@ -39,15 +33,16 @@ def start_quize(questions):
                 counter += 1
                 print(f"correct: [{answer[choice]}] is the right answer!!")
             else:
-                print("Oops! Not this time, you entered a wrong answer.")
+                print("Oops! that's not the correct ans")
+            if counter == 3:
+                        print(f"thank  you for playing total questions is 3 and you had gone {counter} times")
+                        print(f"you scored: {score}/{len(questions)}")
+                        sys.exit()
+
 
         else:
             print("Oops! Not this time, you entered a wrong answer.")
         
-            
-        
-        
-       
     start = False
 
 
