@@ -35,7 +35,9 @@ def start_quize(questions):
             continue
 
         print(questions[choice])
+
         select = input("Answer: ").strip().lower()
+        
         answered_questions.add(choice)
 
         if select == answer[choice].lower():
