@@ -30,3 +30,8 @@ def reverse_string(text):
         return reverse_string(text[1:]) + text[0]
 
 print(reverse_string("hello"))
+
+print("==============sum a list using recursive backtracking=============")
+
+def sum_list(numbers):
+    
