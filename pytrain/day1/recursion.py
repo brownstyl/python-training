@@ -21,7 +21,7 @@ def factorial(n):
 
 print(factorial(4))
 
-print("=================reversing a string usig recursive method===================")
+print("=================reversing a string using recursive method===================")
 
 def reverse_string(text):
     if len(text) <= 1:
@@ -34,4 +34,19 @@ print(reverse_string("hello"))
 print("==============sum a list using recursive backtracking=============")
 
 def sum_list(numbers):
-    
+    if len(numbers) == 0 :
+        return 0
+    else:
+        return numbers[0] + sum_list(numbers[1:])
+
+print(sum_list([1,2,3,4]))
+
+print("================fibonancci using recursion==================")
+
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+
+print(fibonacci(6))
