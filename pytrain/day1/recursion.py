@@ -50,3 +50,15 @@ def fibonacci(n):
         return fibonacci(n-1) + fibonacci(n-2)
 
 print(fibonacci(6))
+
+def fib2(n):
+    step1 = 0
+    step2 = 1
+
+    for _ in range(0, n):
+        temp = (step2, step1+step2)
+        step1 = temp[0]
+        step2 = temp[1]
+    return step1
+
+print(fib2(5))
