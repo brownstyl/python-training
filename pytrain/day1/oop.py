@@ -5,4 +5,8 @@ class Dog:
         self.can_bite = True
         self.is_hungry = True
     
-    def 
+    def bark(self):
+        return f"the dog {self.name} shouts woof! woof!"
+    
+    def chop(self):
+        pass
