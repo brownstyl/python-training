@@ -88,3 +88,11 @@ def reverse_pointer_method(word):
     return "".join(char)
 
 print(reverse_pointer_method("browen"))
+
+print("=====================censored text banned word================")
+
+def censor_words(text, banned_word):
+   word = text.split(banned_word)
+   return "***".join(word)
+
+print(censor_words("[my, pussy, is, big]", "pussy"))
