@@ -70,3 +70,21 @@ def rev_string(word):
     return string_to_reverse
 
 print(rev_string("apple"))
+
+print("=====================implementing two pointer method in reversing string===================")
+
+def reverse_pointer_method(word):
+    #convert the str to list
+    char = list(word)
+
+    #declare your pointer, one at the front and another at the back
+    left = 0
+    right = len(char)-1
+
+    while left < right:
+        char[left], char[right] = char[right], char[left]
+        left += 1
+        right -= 1
+    return "".join(char)
+
+print(reverse_pointer_method("browen"))
