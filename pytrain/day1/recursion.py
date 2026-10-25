@@ -62,3 +62,11 @@ def fib2(n):
     return step1
 
 print(fib2(5))
+
+def rev_string(word):
+    string_to_reverse = ""
+    for char in word:
+        string_to_reverse = char + string_to_reverse
+    return string_to_reverse
+
+print(rev_string("apple"))
