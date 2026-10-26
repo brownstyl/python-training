@@ -1,4 +1,3 @@
-
 def count_comleted_task(tasks):
     if not tasks:
         print("Task manager is currently empty and cannot be empty please add some task")
@@ -28,3 +27,10 @@ def main():
    print(count_comleted_task(task))
 
 main()
+
+
+#abs represents absolute difference that means it turns all negative numbers to positive integers
+def differences(a, b):
+   return abs(a // b)
+
+print(differences(-10, 5))
