@@ -96,3 +96,9 @@ def censor_words(text, banned_word):
    return "***".join(word)
 
 print(censor_words("[my, pussy, is, big]", "pussy"))
+
+a = [1, 2, 3]
+b = a
+b += [4]
+print(id(a), id(b))
+print(a)
