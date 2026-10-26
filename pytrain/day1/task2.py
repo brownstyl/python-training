@@ -49,3 +49,5 @@ print(
     least_difference(1, 10, 10),
     least_difference(5, 6, 7),
 )
+
+print(1, 2, 3, sep='...', flush=True )
