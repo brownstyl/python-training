@@ -21,3 +21,22 @@ module addresses several problems in software development.
 * code reuse: when you get to write a function once and be able to import and use it.
 * collaboration: different developers can work on seperate parts of a project with clearer boundaries.
 * maintainance and testing: a developer can test ans correct component without having to navigate the entire application.
+
+# serveral common ways to import python codes
+* method 1: importing the whole module
+example  [`import math
+    print(math.sqrt(25))`]
+**math/sqrt make it possible for one to be able to use functions inside of a module that was exported.***
+
+* method 2: import a specific function j
+example [`from math import sqrt    #print(sqrt(25))`]
+**now it is possible to use square root (sqrt) directly and it is useful when you only need few names or functions  from that particular module.
+
+* method 3: import with an alias 
+example: [`import math as m    #print(m.sqrt(25))`]
+**the name [m] is used in place of math in the file. and elias can be convinient when the original  name is too long
+
+* method 4: import serveral functions
+examples: [`from math import sqrt, factorial  #print(sqrt(25), #print(factorial(25)))`]
+**in this stage you are only importing the functions you wanna use in one line.
+
