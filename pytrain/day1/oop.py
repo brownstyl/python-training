@@ -9,4 +9,6 @@ class Dog:
         return f"the dog {self.name} shouts woof! woof!"
     
     def chop(self):
-        pass
+        return f"i have eaten today on {self.breed}"
+print(Dog.bark("dogglass"))
+
