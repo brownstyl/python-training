@@ -51,3 +51,7 @@ print(
 )
 
 print(1, 2, 3, sep='...', flush=True )
+
+items = ["apple", "banana", "growel", "anabella"]
+find_max_item_length = max(items, key=len)
+print(find_max_item_length)
