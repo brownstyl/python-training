@@ -40,3 +40,18 @@ example: [`import math as m    #print(m.sqrt(25))`]
 examples: [`from math import sqrt, factorial  #print(sqrt(25), #print(factorial(25)))`]
 **in this stage you are only importing the functions you wanna use in one line.
 
+# what does if __name__ ==  "__main__": means
+*this is importanr pattern when  writing reusable modules*
+
+if that particular line of code is in your code just know that when you run that file of code directly, python sets it's special vairable  __name__ to "__main__". then  any other code that is benith it runs
+**so therefore when another file imports that particular file where you had that __init__ so the module name changes and becomes the original module the person imported from the file so that block doesnt run. and avoid you running that file automatically when imported.*
+
+# package 
+*package is related to module but they are never identical that means they dont do same work but related to do same kind of job on the field*
+
+* __init__.py is often used to mark a directory as a regular package and can also define package initialization behavior.
+
+# NOTICE 
+#something important that we have to know about python is that. 
+* when trying to import from an upper chamber (a parent folder) into a child folder [`you must opt ouuta that folder on the command line and be on the parent folder`] and also you should take `note` that once you're still in that child's folder and you try to run it from there, it will crash example `python3 add_balance.py` this happened because pytho loses track of where the parent folder is to make it work
+
