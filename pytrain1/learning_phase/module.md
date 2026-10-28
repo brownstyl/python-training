@@ -54,4 +54,6 @@ if that particular line of code is in your code just know that when you run that
 # NOTICE 
 #something important that we have to know about python is that. 
 * when trying to import from an upper chamber (a parent folder) into a child folder [`you must opt ouuta that folder on the command line and be on the parent folder`] and also you should take `note` that once you're still in that child's folder and you try to run it from there, it will crash example `python3 add_balance.py` this happened because pytho loses track of where the parent folder is to make it work
+run it by going back to the main parent folder `python3 -m pytrain.learning_phase.mod1`
+
 
