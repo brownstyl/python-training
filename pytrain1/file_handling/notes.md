@@ -11,5 +11,10 @@
 # understanding read(), readline() and readlines()
 these are three methods and all reads text, but they behave differently.
 
-* read() this reads all remaining content
+* read() this reads all remaining content which is best for `small` files when you want the `whole` contents as one `string`.
+
+* readline(): readline helps to read `one` line at a `time` and reading one line at a times makes readline ends with a `new line`. also u can use [`readlines()`] but readlines just read all the content in the file and return the contents in one line as in jampacking them together but into a list.
+
+
+
 
