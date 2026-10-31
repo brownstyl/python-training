@@ -17,4 +17,10 @@ these are three methods and all reads text, but they behave differently.
 
 **you can use `tell()` to inspect the current position of the characters or things that  is inside the file `then` use `seek()` to move seek() just like moving to the next indexes**
 
+# reading anad writing to BINARY FILE
+ examples of binary files are 
+* `.jpg`
+* `.pdf`
+* `.zip`
+and many other audio and video formats
 
