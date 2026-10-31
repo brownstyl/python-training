@@ -15,6 +15,6 @@ these are three methods and all reads text, but they behave differently.
 
 * readline(): readline helps to read `one` line at a `time` and reading one line at a times makes readline ends with a `new line`. also u can use [`readlines()`] but readlines just read all the content in the file and return the contents in one line as in jampacking them together but into a list.
 
-
+**you can use `tell()` to inspect the current position of the characters or things that  is inside the file `then` use `seek()` to move seek() just like moving to the next indexes**
 
 
