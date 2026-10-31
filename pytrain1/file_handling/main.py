@@ -1,7 +1,6 @@
 #file handling 
 with open("exam.txt", "w", encoding="utf-8") as file:
-    file.write("obi: i'm coming\n")
-    file.write("my name is gabriel\n") 
+    file.write("ABCDE")
 
 try:
     with open("exam.txt", "r", encoding="utf-8") as reading:
@@ -17,4 +16,16 @@ with open("exam.txt", "r", encoding="utf-8") as file_reading:
 
     print(first_line)
     print(second_line)
+
+print("=============using tell() function and  seek() ===================")
+
+with open("exam.txt", "r") as checking:
+    print(checking.tell())
+    print(checking.read(2))
+    
+    print(checking.tell())
+    print(checking.seek(0))
+
+    print(checking.tell())
+
 
