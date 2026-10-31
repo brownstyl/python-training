@@ -22,10 +22,18 @@ print("=============using tell() function and  seek() ===================")
 with open("exam.txt", "r") as checking:
     print(checking.tell())
     print(checking.read(2))
-    
+
     print(checking.tell())
     print(checking.seek(0))
 
     print(checking.tell())
 
+print("========binary reading=========")
+with open("images.png", "rb") as image:
+    data = image.read()
+    print(data)
+
+# print("================ to writing binary file===============")
+# with open("images.png","wb") as img:
+#     img.write(b"ABC")
 
