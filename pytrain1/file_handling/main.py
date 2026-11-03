@@ -28,12 +28,55 @@ with open("exam.txt", "r") as checking:
 
     print(checking.tell())
 
-print("========binary reading=========")
-with open("images.png", "rb") as image:
-    data = image.read()
-    print(data)
+# print("========binary reading=========")
+# with open("image.png", "rb") as image:
+#     data = image.read()
+#     print(data)
 
 # print("================ to writing binary file===============")
-# with open("images.png","wb") as img:
+# with open("image.png","ab") as img:
 #     img.write(b"ABC")
 
+
+#sorting from a dictionary
+print('================sorting from dictionary=============')
+books = [
+    {
+        "id":"001",
+        "title": "python",
+        "price": 2000,
+    },
+
+    {
+
+        "id":"002",
+        "title": "go-lang",
+        "price": 5000,
+    },
+
+    {
+
+        "id":"003",
+        "title": "c++",
+        "price": 10000,
+    }
+]
+
+for values in books:
+    retrieve_id = values['id']
+    their_price = values['price']
+    
+    if retrieve_id == '001':
+        print(retrieve_id)
+        print('froma price:', their_price)
+        their_price = 40300
+        print('current price', their_price)
+
+print('=========fixing to each othert to avoid double or same team pairing with each other======')
+
+teams = ["chelsea", "bacca", "MTD", "Arsenal"]
+N = len(teams)
+
+for i in range(0, N):
+    for j in range(i + 1, N):
+        print(teams[i] +"-"+ teams[j])
