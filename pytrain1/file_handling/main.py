@@ -80,3 +80,13 @@ N = len(teams)
 for i in range(0, N):
     for j in range(i + 1, N):
         print(teams[i] +"-"+ teams[j])
+
+print('========= a function that only accepts positive integers======')
+
+def positive_ints(num):
+    if not isinstance(num, int) or num < 0:
+        return f"Oops [{num}] you enter needs to be a (positive int from 0-any num) not {num}"
+    else:
+        return num
+
+print(positive_ints(-5))
