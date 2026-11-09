@@ -37,10 +37,10 @@ def main():
     res = subtract(10, 3)
     print(res)
 
-    pre = is_even(2)   
+    pre = is_even(89)
     print(pre)
 
-    positive = is_positive(4)
+    positive = is_positive(-4)
     print(positive)
 
 
@@ -49,5 +49,4 @@ greet("Brownstyl")
 print(small_letter("HELLO WORLD"))
 print(add(2,4))
 main()
-
 
