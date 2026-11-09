@@ -1,1 +1,22 @@
 .vscode/
+roland
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python runtime caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
