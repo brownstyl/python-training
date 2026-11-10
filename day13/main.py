@@ -21,3 +21,10 @@ def hello_world():
     return "<h1> hello this is me learning how this pipline works</h1>"
 
 
+if __name__ == "__main__":
+    uvicorn.run(
+        "__main__:app",
+        host= "0.0.0.0",
+        port=8080,
+        reload= True
+    )
