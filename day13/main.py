@@ -20,7 +20,6 @@ app.get("/", response_class=HTMLResponse)
 def hello_world():
     return "<h1> hello this is me learning how this pipline works</h1>"
 
-
 if __name__ == "__main__":
     uvicorn.run(
         "__main__:app",
@@ -28,4 +27,3 @@ if __name__ == "__main__":
         port=8080,
         reload= True
     )
-    
