@@ -1,0 +1,3 @@
+INFO -- my name is brownstyl, i'm 20yrs old, and schools in Learn2earn.ng
+WARNING -- Note that this message is not a contradicting message at all....
+ERROR -- cannot access variables please check and correct the use of your variable.
