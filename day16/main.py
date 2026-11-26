@@ -18,7 +18,13 @@ print(platform(0, 1))
 from platform import machine
 print(machine())
 
-"""to know the real processor name (if possible), run this"""
-from platform import processor
+"""to know just the system and nothing more run this"""
+from platform import system, version
 
-print("Processor", processor())
+print(version())
+print(system())
+
+#when you wann print every kinda module you'll use across your code you can as well view those module using the codes below.
+import os
+
+print(dir(os))
