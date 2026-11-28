@@ -1,0 +1,3 @@
+Learning Python file handling
+The with statement closes the file automatically.
+Use UTF-8 encoding for text files.
