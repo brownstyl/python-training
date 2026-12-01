@@ -32,6 +32,8 @@ def main() -> None:
     print(f"JSON: {encoded}")
     print(f"Decoded: {json.loads(encoded)}")
 
+deal = "I love Python!"
+print(deal[0:11:3])  # Slicing with a step of 3
 
 if __name__ == "__main__":
     main()

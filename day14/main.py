@@ -28,9 +28,7 @@ def load_pixels(image_path: Path) -> tuple[Image.Image, list[list[tuple[int, int
 
 
 # Create a function that converts the pixel grid into a text preview.
-def print_pixel_preview(
-    pixels: list[list[tuple[int, int, int]]],
-    width: int,
+def print_pixel_preview(pixels: list[list[tuple[int, int, int]]], width: int,
 ) -> None:
     # Calculate the original image size from the pixel grid.
     image_height = len(pixels)
