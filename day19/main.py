@@ -32,8 +32,37 @@ def main() -> None:
     print(f"JSON: {encoded}")
     print(f"Decoded: {json.loads(encoded)}")
 
+
+
+
+
+
+
+
+
+
 deal = "I love Python!"
 print(deal[0:11:3])  # Slicing with a step of 3
 
+trial = "learn2earn otukpo"
+modify = trial.replace('learn2earn', 'TalentNation')
+print(modify)
+
+# ising if statements to check for the presence of a substring
+if modify.startswith('learn'):
+    print("they do not know their right and left")
+else:
+    print("they know their right and left")
+
+
+
+
+
+
+
+
+
+
 if __name__ == "__main__":
-    main()
+    # main()
+    pass
