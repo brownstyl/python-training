@@ -54,6 +54,27 @@ if modify.startswith('learn'):
 else:
     print("they know their right and left")
 
+dic_comp = {x: x**3 for x in range(3)}
+print(dic_comp)
+
+
+
+numbers = [4, 2, 7, 2, 8, 2, 4, 9]
+
+most_repeated = None
+highest_count = 0
+
+# Loop through each unique number using set()
+for num in set(numbers):
+    count = numbers.count(num)
+    print(count)
+
+    # Update if we find a number with a higher count
+    if count > highest_count:
+        highest_count = count
+        most_repeated = num
+
+print(f"Most repeated number: {most_repeated} (appeared {highest_count} times)")
 
 
 
