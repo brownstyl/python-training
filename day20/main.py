@@ -45,10 +45,13 @@ for nums in set(numbers):
     count = numbers.count(nums)
     
     if count > highest_count:
-        
         highest_count = count
+        winners = [nums]
+    elif count == highest_count:
         winners.append(nums)
+    
 
 
 print(winners)
 print(highest_count)
+print(f"the number {winners} appeared ({highest_count}) times in the list ")
