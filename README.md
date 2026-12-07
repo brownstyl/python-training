@@ -1,60 +1,85 @@
-<div align="center">
+# 🐍 Python Training
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&height=70&lines=Hey%2C+I'm+brownstyl+%F0%9F%91%8B;I+build+with+Go+%26+Python;Turning+ideas+into+working+software" alt="Animated greeting: Hey, I'm brownstyl; I build with Go and Python; Turning ideas into working software" />
+A personal repository for learning Python through exercises, experiments, and small projects.
 
-### 🛠️ Curious mind. Builder at heart. Always shipping.
-
-⚡ I turn ideas into projects, bugs into lessons, and coffee into commits.
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-</div>
+## 📚 Topics
 
-## 🚀 What I’m about
+This repository contains practical examples and practice code covering:
 
-I’m a developer who learns by building. I enjoy creating practical software, exploring backend development, and figuring out how to make ideas work in the real world.
+- Python fundamentals
+- Variables, data types, and operators
+- Conditionals and loops
+- Functions and modules
+- Lists, dictionaries, tuples, and sets
+- Object-oriented programming
+- File handling
+- APIs and external libraries
+- Error handling and debugging
+- Small command-line applications
 
-- 🔧 Building with Go and Python
-- 🧠 Exploring backend systems, APIs, and AI
-- 🧪 Learning by experimenting, debugging, and shipping
-- 🌱 Always working on the next thing
+## 🚀 Getting Started
 
-## 🎯 Projects I’m working on
+### Prerequisites
 
-### 🤖 [offline_ai](https://github.com/brownstyl/offline_ai) · 🔒 Private
+- Python 3.10 or newer
+- Git
 
-A Go SMS backend connected to a Python AI engine powered by Gemini.
+### Clone the repository
 
-### 🎨 [ascii-art](https://github.com/brownstyl/ascii-art)
+```bash
+git clone https://github.com/brownstyl/python-training.git
+cd python-training
+```
 
-A Go project exploring ASCII art.
+### Run a Python file
 
-### 🏆 [tournamentlab](https://github.com/brownstyl/tournamentlab)
+```bash
+python3 path/to/file.py
+```
 
-A project focused on tournaments and experimenting with ideas.
+## 📁 Repository Structure
 
-### 🏫 CampusFlow
+```text
+python-training/
+├── exercises/       # Practice exercises and coding problems
+├── projects/        # Larger standalone Python projects
+├── examples/        # Small demonstrations of Python concepts
+└── README.md
+```
 
-CampusFlow project — I’ll add the repository link when I have its URL.
+> The structure may expand as new topics are added.
 
-## 📈 GitHub stats
+## 🧪 Testing
 
-<div align="center">
+If pytest is available, run tests from the repository root:
 
-![brownstyl's contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=brownstyl&theme=tokyonight&hide_border=true)
+```bash
+python3 -m pytest
+```
 
-![brownstyl's GitHub stats](https://github-readme-stats.vercel.app/api?username=brownstyl&show_icons=true&theme=tokyonight&hide_border=true)
+## 🎯 Goals
 
-![brownstyl's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=brownstyl&layout=compact&theme=tokyonight&hide_border=true)
+- Build strong Python fundamentals
+- Practice problem-solving
+- Learn through experimentation
+- Create reusable and readable code
+- Develop confidence in backend and automation projects
 
-</div>
+## 🤝 Contributing
+
+This is a personal learning repository, but suggestions are welcome.
+
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Open a pull request
+
+## 👤 Author
+
+Created and maintained by [brownstyl](https://github.com/brownstyl).
 
 ---
 
-<div align="center">
-
-### 💡 Keep learning. Keep building. Keep going.
-
-</div>
+⭐ If you find this repository useful, consider starring it.
