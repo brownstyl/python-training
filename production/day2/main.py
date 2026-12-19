@@ -1,6 +1,6 @@
 
 def has_duplicate_reference(reference_ids):
-    seen = []
+    seen = ()
     for ids in reference_ids:
 
         if ids in seen:
