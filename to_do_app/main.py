@@ -1,5 +1,6 @@
 
 from datetime import datetime
+
 while True:
     print("1. Add Task")
     print("2. View task")
@@ -16,7 +17,7 @@ while True:
         else:
             time_stamp = datetime.now().strftime("%Y-%M-%D %H:%M:%S")
             with open("file.txt", "a") as write_to_file:
-                writing_to_file = write_to_file.write(f'written on: {time_stamp} \n {str(add_task)} \n \n')
+                writing_to_file = write_to_file.write(f'written on: {time_stamp} \n {add_task!s} \n \n')
 
             print("====successfully added===")
             print()
