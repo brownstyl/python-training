@@ -4,7 +4,7 @@ def add_it_up(number):
     temp = 0
     total = 0
 
-    for num in range(0, number):
+    for num in range(number):
         temp = num
         total += temp
     return total
