@@ -12,14 +12,13 @@ def Divide(a, b):
 
     
 def main():
-    first = input("Provide First number: ")
-    second = input("Provide Second Number: ")
+    input("Provide First number: ")
+    input("Provide Second Number: ")
 
     operator_list = ["+", "-", "/", "*"]
     print(operator_list, end=" ")
     
-    key = input(f"\nchose an operator: ")
-    functions = [Add, Subtract, Divide, Multiply]
+    input("\nchose an operator: ")
 
     
 
