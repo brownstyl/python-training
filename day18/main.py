@@ -1,6 +1,5 @@
 from pathlib import Path
 
-
 sample_file = Path(__file__).parent / "sample.txt"
 
 # "r" opens a file for reading. The with statement closes it when the block ends.
