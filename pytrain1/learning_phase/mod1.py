@@ -1,4 +1,5 @@
 import json
+
 from pytrain1.day1.task2 import count_comleted_task
 
 task = [
