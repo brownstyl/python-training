@@ -55,7 +55,7 @@ def fib2(n):
     step1 = 0
     step2 = 1
 
-    for _ in range(0, n):
+    for _ in range(n):
         temp = (step2, step1+step2)
         step1 = temp[0]
         step2 = temp[1]
