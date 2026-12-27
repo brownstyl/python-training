@@ -1,5 +1,6 @@
-import time
 import getpass
+import time
+
 
 def password():
     correct_pass = "brown"
