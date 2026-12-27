@@ -1,6 +1,5 @@
 import logging
 
-
 #logging files to see how they print detailed message of what is happening in our codes
 
 name = "brownstyl"
