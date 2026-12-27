@@ -1,4 +1,4 @@
-#! production ready kinda code environment
+# production ready kinda code environment
 
 def can_transfer(balance, amount, minimum, maximum):
     if amount <= 0:
