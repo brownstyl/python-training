@@ -77,7 +77,7 @@ print('=========fixing to each othert to avoid double or same team pairing with 
 teams = ["chelsea", "bacca", "MTD", "Arsenal"]
 N = len(teams)
 
-for i in range(0, N):
+for i in range(N):
     for j in range(i + 1, N):
         print(teams[i] +"-"+ teams[j])
 
