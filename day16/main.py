@@ -1,6 +1,6 @@
 #using rand function/module
 
-from random import randint, randrange
+from random import randint
 
 for i in range(10):
     print(randint(1, 10), end=' ')
@@ -16,6 +16,7 @@ print(platform(0, 1))
 
 # want to print a generic name of the processor that runs on your OS use this.
 from platform import machine
+
 print(machine())
 
 """to know just the system and nothing more run this"""
