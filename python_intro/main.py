@@ -24,10 +24,7 @@ def subtract(a, b):
     return a-b
 
 def is_even(number):
-    if number % 2 == 0:
-        return True
-    else:
-        return False
+    return number % 2 == 0
 
 def is_positive(number):
     return number > 0
